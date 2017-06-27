@@ -2,3 +2,8 @@
 # References
 - [Sample code](http://dlib.net/face_landmark_detection_ex.cpp.html)
 - [Landmark positions reference](http://www.pyimagesearch.com/2017/04/10/detect-eyes-nose-lips-jaw-dlib-opencv-python/)
+# Trouble Shooting
+## Including dlib in your Clion project
+
+## References
+* [How to find libraries](https://cmake.org/Wiki/CMake:How_To_Find_Libraries)
