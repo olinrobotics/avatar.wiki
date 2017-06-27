@@ -5,5 +5,6 @@
 # Trouble Shooting
 ## Including dlib in your Clion project
 
-## References
+### References
 * [How to find libraries](https://cmake.org/Wiki/CMake:How_To_Find_Libraries)
+* [Example cmake with dlib](https://github.com/SyllogismRXS/opencv-workbench/blob/master/cmake/Modules/FindDLIB.cmake)
