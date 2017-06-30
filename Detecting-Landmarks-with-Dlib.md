@@ -10,9 +10,11 @@
 `set(LIBS ${LIBS} ${dlib_LIBRARIES})`
 `target_link_libraries(${PROJECT_NAME} ${dlib_LIBS})`
 2. Add FindDlib.cmake to ...
+3.
 
 __References__
 * [How to find libraries](https://cmake.org/Wiki/CMake:How_To_Find_Libraries)
 * [Example find dlib cmake file](https://github.com/SyllogismRXS/opencv-workbench/blob/master/cmake/Modules/FindDLIB.cmake)
+* [Examble dlib config cmake file](https://github.com/davisking/dlib/blob/master/dlib/cmake_utils/dlibConfig.cmake.in)
 
-_last edited by Sophia Nielsen on 6/27/17
+_last edited by Sophia Nielsen on 6/27/17_
