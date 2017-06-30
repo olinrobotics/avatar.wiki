@@ -6,3 +6,5 @@
 2. mkdir build --> cd build
 3. cmake ..
 4. make
+5. sudo make install
+6. sudo ldconfig --> will update shared library cache
