@@ -6,5 +6,5 @@
 - __Result__: Cursor movement
 - __Components__:
 1. Landmark detection with dlib ([documentation)](https://github.com/olinrobotics/avatar/wiki/Detecting-Landmarks-with-Dlib)
-2. Real time landmark detection with webcame (documentation)
+2. Real time landmark detection with webcam (documentation)
 
