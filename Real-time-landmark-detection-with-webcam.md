@@ -1,6 +1,6 @@
 ## Function Documenetation
 
-* _Mat::push_back_: Adds one or more elements to the bottom of a matrix
+* __Mat::push_back__: Adds one or more elements to the bottom of a matrix, parameters: elements
 
 ## References
 * [Sample code](http://dlib.net/webcam_face_pose_ex.cpp.html)
