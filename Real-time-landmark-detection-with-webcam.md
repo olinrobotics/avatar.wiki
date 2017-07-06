@@ -5,6 +5,7 @@
 ## References
 * [Sample code](http://dlib.net/webcam_face_pose_ex.cpp.html)
 * [Basic Stuructues OpenCV](http://docs.opencv.org/2.4/modules/core/doc/basic_structures.html)
+* [Serialization](https://isocpp.org/wiki/faq/serialization)
 
 _This page is under construction_
 
