@@ -9,4 +9,4 @@ instead of
 ## Reference
 * [dlib documentation](http://dlib.net/python/index.html#)
 
-__Last edited by Sophia Nielsen on 7/7/2017__
+_Last edited by Sophia Nielsen on 7/7/2017_
