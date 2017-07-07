@@ -3,6 +3,7 @@
 * ex/
 
 `set(SOURCE_FILES control_avatar.cpp)`
+
 `add_executable(avatar ${SOURCE_FILES})`
 
 ## References
