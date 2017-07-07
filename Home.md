@@ -1,6 +1,7 @@
 # Overview
 
 # Versions
+
 ## Avatar 0.1
 - __Controls__: nose position
 - __Results__: mouse movement
@@ -8,8 +9,9 @@
 1. Landmark detection with dlib ([documentation)](https://github.com/olinrobotics/avatar/wiki/Detecting-Landmarks-with-Dlib)
 2. Real time landmark detection with webcam (documentation)
 
-# Resources
-* [Tutorials](https://github.com/olinrobotics/avatar/wiki/Tutorials)
 ## Avatar 0.2
 - __Controls__: nose position, mouth open/close
 - __Results__: mouse movment, mouse click
+
+# Resources
+* [Tutorials](https://github.com/olinrobotics/avatar/wiki/Tutorials)
