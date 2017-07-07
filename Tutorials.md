@@ -13,7 +13,7 @@
 
 ## Git and Github
 
-* [Git and Github Starter Guide](https://www.codecademy.com/learn/learn-git)
+* [Git and Github Tutorials](https://github.com/olinrobotics/avatar/wiki/Github-Starter-Guide)
 
 _This page is under construction_
 
