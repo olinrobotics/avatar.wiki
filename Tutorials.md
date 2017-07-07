@@ -1,10 +1,11 @@
 ## C++
 
-* [Command Line Compiling in C++]()
+* [Command Line Compiling in C++](ADD LINK) 
+* [C++ Troubleshooting](https://github.com/olinrobotics/avatar/wiki/Cpp-Troubleshooting)
 
 ## CLion
 
-* [Git and Github in Clion]()
+* [Git and Github in Clion](ADD LINK)
 * [Installing dlib C++ with CLion](https://github.com/olinrobotics/avatar/wiki/Installing-dlib-C---with-CLion)
 
 ## Dlib
