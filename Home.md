@@ -7,4 +7,5 @@
 - __Components__:
 1. Landmark detection with dlib ([documentation)](https://github.com/olinrobotics/avatar/wiki/Detecting-Landmarks-with-Dlib)
 2. Real time landmark detection with webcam (documentation)
-
+# Resources
+* [Tutorials](https://github.com/olinrobotics/avatar/wiki/Tutorials)
