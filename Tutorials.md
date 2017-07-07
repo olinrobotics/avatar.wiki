@@ -11,6 +11,10 @@
 
 * [Installing dlib C++ with CLion](https://github.com/olinrobotics/avatar/wiki/Installing-dlib-C---with-CLion)
 
+## Git and Github
+
+* [Git and Github Starter Guide](https://www.codecademy.com/learn/learn-git)
+
 _This page is under construction_
 
-_Last edited by Sophia Nielsen 6/7/2017_
+_Last edited by Sophia Nielsen 7/7/2017_
