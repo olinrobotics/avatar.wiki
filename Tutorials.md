@@ -8,7 +8,7 @@
 * [Git and Github in Clion](ADD LINK)
 * [Installing dlib C++ with CLion](https://github.com/olinrobotics/avatar/wiki/Installing-dlib-C---with-CLion)
 
-## Dlib
+## dlib
 
 * [Installing dlib C++ with CLion](https://github.com/olinrobotics/avatar/wiki/Installing-dlib-C---with-CLion)
 
@@ -16,6 +16,10 @@
 
 * [Git and Github Tutorials](https://github.com/olinrobotics/avatar/wiki/Github-Starter-Guide)
 * [Git for Windows](https://github.com/olinrobotics/avatar/wiki/Git-for-Windows)
+
+## openCV
+
+* [Installing openCV](ADD LINK)
 
 _This page is under construction_
 
