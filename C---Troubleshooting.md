@@ -2,9 +2,7 @@
 * Make sure you are adding the correct executables
 * ex/
 
-`set(SOURCE_FILES`
-        `control_avatar.cpp)`
-
+`set(SOURCE_FILES control_avatar.cpp)`
 `add_executable(avatar ${SOURCE_FILES})`
 
 ## References
