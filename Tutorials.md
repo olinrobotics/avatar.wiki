@@ -14,6 +14,7 @@
 ## Git and Github
 
 * [Git and Github Tutorials](https://github.com/olinrobotics/avatar/wiki/Github-Starter-Guide)
+* [Git for Windows](https://github.com/olinrobotics/avatar/wiki/Git-for-Windows)
 
 _This page is under construction_
 
