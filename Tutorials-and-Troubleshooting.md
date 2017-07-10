@@ -22,6 +22,10 @@
 * [Installing openCV](ADD LINK)
 * [OpenCV Troubleshooting](https://github.com/olinrobotics/avatar/wiki/OpenCV-Troubleshooting)
 
+## ROS
+
+* [ROS Publishers and Subscribers C++](https://github.com/olinrobotics/avatar/wiki/ROS-Publishers-and-Substribers-C--)
+
 _This page is under construction_
 
 _Last edited by Sophia Nielsen 7/7/2017_
