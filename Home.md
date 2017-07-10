@@ -14,4 +14,4 @@
 - __Results__: mouse movment, mouse click
 
 # Resources
-* [Tutorials](https://github.com/olinrobotics/avatar/wiki/Tutorials)
+* [Tutorials](https://github.com/olinrobotics/avatar/wiki/Tutorials-and-Troubleshooting)
