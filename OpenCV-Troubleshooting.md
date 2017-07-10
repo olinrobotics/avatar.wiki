@@ -8,7 +8,7 @@
 
 `set(OpenCV_DIR "/usr/lib/opencv")`
 
-`find_package(OpenCV REQUIRED COMPONENTS core improc highgui)`
+`find_package(OpenCV REQUIRED COMPONENTS core imgproc highgui)`
 
 `include_directories(${OpenCV_INCLUDE_DIRS})`
 
