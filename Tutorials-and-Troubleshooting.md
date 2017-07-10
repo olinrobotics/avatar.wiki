@@ -20,6 +20,7 @@
 ## openCV
 
 * [Installing openCV](ADD LINK)
+* [OpenCV Troubleshooting](ADD LINK)
 
 _This page is under construction_
 
