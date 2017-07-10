@@ -20,7 +20,7 @@
 ## openCV
 
 * [Installing openCV](ADD LINK)
-* [OpenCV Troubleshooting](ADD LINK)
+* [OpenCV Troubleshooting](https://github.com/olinrobotics/avatar/wiki/OpenCV-Troubleshooting)
 
 _This page is under construction_
 
