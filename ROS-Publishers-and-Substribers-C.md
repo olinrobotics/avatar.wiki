@@ -14,7 +14,7 @@ Under that, write:
 For more on namespaces go [here](https://msdn.microsoft.com/en-us/library/5cb46ksf.aspx)
 ## Publishers
 ### Initialize ROS
-Allows ROS to communicate through command line
+This [initializes the node](http://wiki.ros.org/roscpp/Overview/Initialization%20and%20Shutdown). argc and argv allow ROS to communicate through the command line. 
 
 `ros::init(argc, argv, "talker");
 
