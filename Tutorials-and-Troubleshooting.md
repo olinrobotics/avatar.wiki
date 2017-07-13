@@ -1,6 +1,7 @@
 ## C++
 
 * [Command Line Compiling in C++](ADD LINK) 
+* [Header Files C++](https://github.com/olinrobotics/avatar/wiki/Cpp-Header-Files)
 * [C++ Troubleshooting](https://github.com/olinrobotics/avatar/wiki/Cpp-Troubleshooting)
 
 ## CLion
