@@ -7,3 +7,6 @@
 
 ### Pointers
 * [ContPtr&](http://answers.ros.org/question/212857/what-is-constptr/)
+
+### Other
+* [Docstrings](http://www.cplusplus.com/forum/beginner/107231/)
