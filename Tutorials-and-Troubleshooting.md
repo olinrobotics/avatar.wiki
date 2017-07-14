@@ -1,6 +1,6 @@
 ## C++
 
-* [C++ Crash Course](ADD LINK)
+* [C++ Crash Course](https://github.com/olinrobotics/avatar/wiki/Cpp-Crash-Course)
 * [Command Line Compiling in C++](ADD LINK) 
 * [Header Files C++](https://github.com/olinrobotics/avatar/wiki/Cpp-Header-Files)
 * [CMake Help](https://github.com/olinrobotics/avatar/wiki/CMake-Help)
