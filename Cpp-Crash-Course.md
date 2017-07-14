@@ -5,6 +5,9 @@
 ### Classes
 * [Classes](http://www.cplusplus.com/doc/tutorial/classes/)
 
+### Functions
+* [Static fucntions](https://stackoverflow.com/questions/558122/what-is-a-static-function)
+
 ### Pointers
 * [ContPtr&](http://answers.ros.org/question/212857/what-is-constptr/)
 
