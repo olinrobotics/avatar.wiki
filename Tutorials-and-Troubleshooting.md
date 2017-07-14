@@ -26,7 +26,7 @@
 
 ## ROS
 
-* [ROS Publishers and Subscribers C++](https://github.com/olinrobotics/avatar/wiki/ROS-Publishers-and-Substribers-C--)
+* [ROS Publishers and Subscribers C++](https://github.com/olinrobotics/avatar/wiki/ROS-Publishers-and-Subscribers-Cpp)
 
 _This page is under construction_
 
