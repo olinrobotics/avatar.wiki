@@ -1,5 +1,5 @@
-1. Make sure you have a [workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace).
-2. Add a [package.xml](http://wiki.ros.org/catkin/package.xml)
+### 1. Make sure you have a [workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace).
+### 2. Add a [package.xml](http://wiki.ros.org/catkin/package.xml)
 
 __Required tags__
 * package name
