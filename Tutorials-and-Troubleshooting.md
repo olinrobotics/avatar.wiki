@@ -28,6 +28,7 @@
 ## ROS
 
 * [ROS Publishers and Subscribers C++](https://github.com/olinrobotics/avatar/wiki/ROS-Publishers-and-Subscribers-Cpp)
+* [Make a ROS Package](ADD LINK)
 
 _This page is under construction_
 
