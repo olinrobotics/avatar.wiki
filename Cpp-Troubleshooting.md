@@ -1,3 +1,22 @@
+### CMake 3.7 or higher is required.  You are running version 2.8.12.2
+* install the new version ([ref](https://askubuntu.com/questions/610291/how-to-install-cmake-3-2-on-ubuntu-14-04))
+* try: 
+`$ sudo apt-get install software-properties-common`
+
+`$ sudo add-apt-repository ppa:george-edison55/cmake-3.x`
+
+`$ sudo apt-get update`
+
+AND
+
+if  cmake is not installed:
+
+`$ sudo apt-get install cmake`
+
+if cmake is installed:
+
+`$ sudo apt-get upgrade`
+
 ### __CMake can not determine linker language for target__
 * Make sure you are adding the correct executables
 * ex/
@@ -17,24 +36,6 @@
 instead of
 `std::vector<rectangle> faces = detector(cimg);`
 
-### CMake 3.7 or higher is required.  You are running version 2.8.12.2
-* install the new version ([ref](https://askubuntu.com/questions/610291/how-to-install-cmake-3-2-on-ubuntu-14-04))
-* try: 
-`$ sudo apt-get install software-properties-common`
-
-`$ sudo add-apt-repository ppa:george-edison55/cmake-3.x`
-
-`$ sudo apt-get update`
-
-AND
-
-if  cmake is not installed:
-
-`$ sudo apt-get install cmake`
-
-if cmake is installed:
-
-`$ sudo apt-get upgrade`
 
 ## References
 * [Cmake documentation](https://cmake.org/cmake/help/v2.8.11/cmake.html#command%3aadd_library)
