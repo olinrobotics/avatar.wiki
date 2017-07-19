@@ -30,6 +30,7 @@ You can find a commented example [here](https://github.com/olinrobotics/edwin/bl
 
 ## Reference
 * [Creating a ROS Package](http://wiki.ros.org/ROS/Patterns/Communication)
+* [Specification of package manifest format (package.xml)](http://www.ros.org/reps/rep-0127.html#version)
 
 _This page is under construction_
 
