@@ -1,6 +1,6 @@
-### CMake 3.7 or higher is required.  You are running version 2.8.12.2
-* install the new version ([ref](https://askubuntu.com/questions/610291/how-to-install-cmake-3-2-on-ubuntu-14-04))
-* try: 
+### CMake 3.7 or higher is required.  You are running version 2.8.12.2 (unresolved)
+* install the new version
+* try: ([ref](https://askubuntu.com/questions/610291/how-to-install-cmake-3-2-on-ubuntu-14-04))
 `$ sudo apt-get install software-properties-common`
 
 `$ sudo add-apt-repository ppa:george-edison55/cmake-3.x`
@@ -16,6 +16,13 @@ if  cmake is not installed:
 if cmake is installed:
 
 `$ sudo apt-get upgrade`
+
+* try: ([ref](https://askubuntu.com/questions/829310/how-to-upgrade-cmake-in-ubuntu))
+1. uninstall cmake: `$ sudo apt remove cmake`
+2. [download](https://cmake.org/download/) latest binaries (latest version of cmake, as of 7/19 cmake-3.9.0-Linux-x86_64.sh)
+3. make binary executable: run `chmod +x /path/to/cmake-3.9.0-Linux-x86_64.sh` (use your own file location instad of /path/to)
+4. run `sudo /path/to/cmake-3.9.0-Linux-x86_64.sh`
+5. script installs to `/opt/cmake-3.9.0-Linux-x86_64.sh` so make a symbolic link to get the `cmake` command: `sudo ln -s /opt/cmake-3.9.0-Linux-x86_64.sh* /usr/local/bin` 
 
 ### __CMake can not determine linker language for target__
 * Make sure you are adding the correct executables
