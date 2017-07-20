@@ -42,6 +42,40 @@ install with checkinstall
 
 `sudo checkinstall`
 
+* Try: 
+
+1. Uninstall your current version.
+
+`sudo apt-get purge cmake`
+
+2. Go to official CMake webpage then download and extract the latest version.
+
+`mkdir ~/temp`
+
+`cd ~/temp`
+
+'wget https://cmake.org/files/v3.9/cmake-3.9.0-rc5.tar.gz`
+
+`tar xzvf cmake-3.9.0-rc5.tar.gz`
+
+`cd cmake-3.9.0-rc5/`
+
+3. Install it by running:
+`./bootstrap`
+
+`make -j4`
+
+`sudo make install`
+
+4. Test your new cmake version.
+
+`cmake --version`
+
+Results of cmake --version:
+
+`cmake version 3.9.X`
+
+`CMake suite maintained and supported by Kitware (kitware.com/cmake).`
 
 ### __CMake can not determine linker language for target__
 * Make sure you are adding the correct executables
