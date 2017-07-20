@@ -24,6 +24,19 @@ if cmake is installed:
 4. run `sudo /path/to/cmake-3.9.0-Linux-x86_64.sh`
 5. script installs to `/opt/cmake-3.9.0-Linux-x86_64.sh` so make a symbolic link to get the `cmake` command: `sudo ln -s /opt/cmake-3.9.0-Linux-x86_64.sh* /usr/local/bin` 
 
+* Try:
+`sudo apt-get install build-essential`
+
+`wget http://www.cmake.org/files/v3.2/cmake-3.2.2.tar.gz`
+
+`tar xf cmake-3.2.2.tar.gz`
+
+`cd cmake-3.2.2`
+
+`./configure`
+
+`make`
+
 ### __CMake can not determine linker language for target__
 * Make sure you are adding the correct executables
 * ex/
