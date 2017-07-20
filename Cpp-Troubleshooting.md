@@ -36,6 +36,12 @@ if cmake is installed:
 `./configure`
 
 `make`
+install with checkinstall
+
+`sudo apt-get install checkinstall`
+
+`sudo checkinstall`
+
 
 ### __CMake can not determine linker language for target__
 * Make sure you are adding the correct executables
