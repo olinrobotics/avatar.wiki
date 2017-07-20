@@ -101,3 +101,6 @@ instead of
 
 ## References
 * [Cmake documentation](https://cmake.org/cmake/help/v2.8.11/cmake.html#command%3aadd_library)
+
+__this page is under construction__
+__last edited by Sophia Nielsen 7/20/2017__
