@@ -1,4 +1,4 @@
-### CMake 3.7 or higher is required.  You are running version 2.8.12.2 (unresolved)
+### CMake 3.7 or higher is required.  You are running version 2.8.12.2 
 * install the new version
 * try: ([ref](https://askubuntu.com/questions/610291/how-to-install-cmake-3-2-on-ubuntu-14-04))
 `$ sudo apt-get install software-properties-common`
