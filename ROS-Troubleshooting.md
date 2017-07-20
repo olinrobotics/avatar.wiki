@@ -21,6 +21,8 @@
 
 `$ make install  # (optionally)`
 
+(found that CMake was not installed `sudo apt-get cmake`)
+
 
 * Try: correct file path
 
