@@ -54,7 +54,7 @@ install with checkinstall
 
 `cd ~/temp`
 
-'wget https://cmake.org/files/v3.9/cmake-3.9.0-rc5.tar.gz`
+`wget https://cmake.org/files/v3.9/cmake-3.9.0-rc5.tar.gz`
 
 `tar xzvf cmake-3.9.0-rc5.tar.gz`
 
