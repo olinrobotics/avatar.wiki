@@ -78,6 +78,7 @@ Results of cmake --version:
 `CMake suite maintained and supported by Kitware (kitware.com/cmake).`
 
 * still not working...([ref](https://unix.stackexchange.com/questions/284848/cmake-not-found-yet-it-is-installed))
+* Run: `PATH="$PATH:/home/usr/opt/bin"`
 
 ### __CMake can not determine linker language for target__
 * Make sure you are adding the correct executables
