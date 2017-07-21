@@ -41,7 +41,9 @@
 
 * (ref)[http://answers.ros.org/question/183212/error-during-catkin_make/]
 * (ref)[http://answers.ros.org/question/156696/catkin_make-error-while-building-rospackage-beginner-tutorial/]
-* Fix: typo in package.xml
+* __Try__: fix typo in package.xml
+* __Try__: reinstalling/installing std_msgs: `sudo apt-get install ros-<distro>-std-msgs`
+* to find names for other ros packages, use `sudo apt-cache search ros-<distro>`
 
 ### The manifest (with format version 2) must not contain the following tags: run_depend
 (when running catkin_make)
