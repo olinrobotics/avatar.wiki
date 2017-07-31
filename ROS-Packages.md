@@ -31,6 +31,7 @@ You can find a commented example [here](https://github.com/olinrobotics/edwin/bl
 ## Reference
 * [Creating a ROS Package](http://wiki.ros.org/ROS/Patterns/Communication)
 * [Specification of package manifest format (package.xml)](http://www.ros.org/reps/rep-0127.html#version)
+* [Creating a ROS Package and Node](https://github.com/ros-industrial/industrial_training/wiki/Creating-a-ROS-Package-and-Node)
 
 _This page is under construction_
 
